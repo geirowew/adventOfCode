@@ -1,4 +1,4 @@
-# Dayx - 2026 Advent of code
+# Day1 - 2026 Advent of code
 # source: https://adventofcode.com/2026
 
 import os
