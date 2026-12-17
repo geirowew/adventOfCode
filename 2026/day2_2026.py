@@ -24,6 +24,9 @@ def process_the_data(theData):
         next_color_index = colors.index(next_color)
         distance = (next_color_index - current_color_index) % len(colors)
 
+        """If the next color is the same as the current color, that calculation gives 0. 
+           The robot must keep moving until it reaches the next waypoint of that color, 
+           one full cycle later, so the script changes that distance to 6."""
         if distance == 0:
             distance = len(colors)
 
@@ -35,8 +38,8 @@ def process_the_data(theData):
 
 def get_the_data():
     """Read the program as a list of lines."""
-    #input_path = Path(__file__).with_name('day2_2026_test_puzzle_input.txt')
-    input_path = Path(__file__).with_name('day2_2026_puzzle_input.txt')
+    input_path = Path(__file__).with_name('day2_2026_test_puzzle_input.txt')
+    #input_path = Path(__file__).with_name('day2_2026_puzzle_input.txt')
     return input_path.read_text(encoding='utf-8').splitlines()
 
 
