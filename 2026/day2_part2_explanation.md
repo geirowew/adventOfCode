@@ -54,8 +54,6 @@ The rearranged program is `rrbbyy`, and the total is
 The script also matches the other examples: `vrvbvg` gives `33`,
 `groovyyoyo` gives `55`, and `roygbvroygbvroygbv` gives `103`.
 
-For the provided puzzle input, the total distance is **6091**.
-
 ## Running
 
 From the repository root in PowerShell:

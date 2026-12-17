@@ -64,8 +64,6 @@ The total is `1 + 3 + 6 + 1 + 5 = 16`.
 The same function also gives the puzzle's other example totals: `roygbv`
 travels `11`, `vbgyor` travels `30`, and `vvvvvv` travels `35`.
 
-For the provided puzzle input, the total distance is **3701**.
-
 ## Running
 
 From the repository root in PowerShell:

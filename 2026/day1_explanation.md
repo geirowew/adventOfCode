@@ -56,11 +56,7 @@ Working from the inside out:
    is `'57'` and `count` is `6`. The count was needed to select the IDs,
    but it is the **ID**, not the count, that gets multiplied.
 4. `int(id)` converts each selected ID from text to a number.
-5. `prod(...)` multiplies those numbers and returns the result:
-
-   ```text
-   57 * 43 * 76 = 186276
-   ```
+5. `prod(...)` multiplies those numbers and returns the result
 
 The one-line calculation is equivalent to:
 
@@ -95,11 +91,7 @@ return prod(int(id) for id in least_common)
 
 3. `[:3]` keeps the first three IDs: `['55', '45', '78']`.
 4. `int(id)` converts each selected ID to a number, and `prod` multiplies
-   them:
-
-   ```text
-   55 * 45 * 78 = 193050
-   ```
+   them
 
 In both parts, IDs with equal counts are selected in the order they first
 appeared. If there are fewer than three distinct IDs, the available IDs are
